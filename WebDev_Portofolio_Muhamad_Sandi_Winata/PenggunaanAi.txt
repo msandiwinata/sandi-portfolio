@@ -1,0 +1,9 @@
+Project ini dikembangkan dengan bantuan ChatGPT untuk brainstorming, penyusunan struktur, pembuatan awal kode, dan review.
+
+WAJIB SEBELUM SUBMISSION:
+1. Buka percakapan ChatGPT yang digunakan untuk mengerjakan project ini.
+2. Gunakan fitur Share untuk membuat link percakapan yang dapat diakses publik.
+3. Tempel link tersebut di bawah ini.
+
+Link percakapan AI:
+[TEMPEL LINK SHARE CHATGPT DI SINI]
